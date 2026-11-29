@@ -69,7 +69,7 @@ class MortgageCalculator:
         )
         loan_amount = st.number_input(
             "Loan Amount ($)",
-            min_value=90000,
+            min_value=0,
             value=int(property_price * 0.9),
             step=100000,
             help="Loan amount will be automatically calculated as 90% of property price unless stated otherwise",
